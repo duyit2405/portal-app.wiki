@@ -7,7 +7,7 @@
 
 API dùng để access và refresh token
 
-**Parameter**: 
+**Parameter URL**: N/A 
 
 **Data POST**
 
