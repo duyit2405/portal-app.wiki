@@ -1,8 +1,11 @@
 **Request**
 
-* **Content-Type**: application/x-www-form-urlencoded
 * **Method**: POST
 * **URL**: /token
+* **Header:**
+
+    Content-Type: application/x-www-form-urlencoded
+
 * **Description**:
 
 API dùng để access và refresh token
