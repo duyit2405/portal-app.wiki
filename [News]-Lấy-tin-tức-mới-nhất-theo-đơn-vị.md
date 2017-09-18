@@ -15,6 +15,10 @@ API Lấy danh sách tin tức mới nhất
 top = 4 (Fixed: là lay 4 tin mới nhất)
 organizationId (lầy từ response sau khi đăng nhập thành công)
 
+**Note For Response:**
+
+- CoverUrl: danh cho hình to ngoài cùng của tin tức. Nếu value = "/app/img/mobifone.jpg" là dành cho default nếu không có hình. Nếu có hình sẽ có map url rõ ràng.
+
 * **Response**:
 
 ```json
@@ -52,7 +56,3 @@ organizationId (lầy từ response sau khi đăng nhập thành công)
     }
 ]
 ```
-
-Note For Response:
-
-- CoverUrl: danh cho hình to ngoài cùng của tin tức. Nếu value = "/app/img/mobifone.jpg" là dành cho default nếu không có hình. Nếu có hình sẽ có map url rõ ràng.
