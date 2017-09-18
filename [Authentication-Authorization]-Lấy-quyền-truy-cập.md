@@ -1,28 +1,53 @@
 **Request**
 
-* **Method**: POST
-* **URL**: /token   
+* **Method**: GET
+* **URL**: /api/UserProfile/GetCurrentUserPermission   
 * **Header:**
 
-    Content-Type: application/x-www-form-urlencoded
+    Authorization: Bearer {access token}
 
 * **Description**:
 
-API dùng để access và refresh token
+API Lấy danh sách quyền truy cập vào các menu của user hiện tại nhằm hiện và ẩn các menu cho thích hợp
 
 **Parameter URL**: N/A 
-
-**Data POST**
-
-* **Content-Type**: application/json
-
-```json
-client_id=846adf3d-946c-4f7b-9369-0abea6a6b1d0&client_secret=8c459d21-0913-4375-aaf0-c7c7b51cd766&grant_type=password&username={username}&password={password}
-
-```
 
 * **Response**:
 
 ```json
-Waiting... from you
+{
+    "IsAdmin": true,
+    "IsManager": false,
+    "NewsPermissions": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "DiscussionPermissions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "TaskPermissions": [
+        0,
+        1,
+        2
+    ],
+    "MeetingPermissions": [
+        0,
+        1,
+        2,
+        3,
+        4
+    ],
+    "CalendarPermissions": [
+        0,
+        1
+    ]
+}
 ```
