@@ -9,7 +9,15 @@
 
 * **Description**:
 
-API dùng để access và refresh token
+API dùng để access và refresh token    
+
+**Tài khoản có thể tích hợp:**    
+
+Username: nguyenphuc  
+pass:123456   
+
+username: manager   
+pass: 123456   
 
 **Note For Response:**
 
