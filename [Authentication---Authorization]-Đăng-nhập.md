@@ -2,7 +2,7 @@
 
 * **Method**: POST
 * **URL**: /token
-* **FULL URL WITH SERVER **: http://vsn.thenhan.com/token
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/token
 * **Header:**
 
     Content-Type: application/x-www-form-urlencoded
