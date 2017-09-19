@@ -16,7 +16,7 @@ API lấy danh sách tin tức mới nhất cho loại tin tức Đơn Vị
 top = 4 (Fixed: là lay 4 tin mới nhất)    
 organizationId (là thuộc đơn vị nào, lấy từ response sau khi đăng nhập thành công)
 
-**Note For Response:**
+* **Note For Response:**
 
 - CoverUrl: danh cho hình to ngoài cùng của tin tức. Nếu value = "/app/img/mobifone.jpg" là dành cho default nếu không có hình. Nếu có hình sẽ có map url rõ ràng.
 
