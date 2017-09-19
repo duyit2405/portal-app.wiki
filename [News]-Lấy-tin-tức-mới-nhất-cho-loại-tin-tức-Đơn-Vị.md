@@ -9,7 +9,7 @@
 
 * **Description**:
 
-API Lấy danh sách tin tức mới nhất 
+API lấy danh sách tin tức mới nhất cho loại tin tức Đơn Vị
 
 **Parameter URL**: N/A 
 
