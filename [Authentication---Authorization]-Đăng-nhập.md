@@ -7,9 +7,7 @@
 
     Content-Type: application/x-www-form-urlencoded
 
-* **Description**:
-
-API dùng để access và refresh token    
+* **Description**: API dùng để access và refresh token    
 
 * **Tài khoản có thể tích hợp:**    
 
