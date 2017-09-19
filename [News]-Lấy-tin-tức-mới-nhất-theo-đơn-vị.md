@@ -13,8 +13,8 @@ API Lấy danh sách tin tức mới nhất
 
 **Parameter URL**: N/A 
 
-top = 4 (Fixed: là lay 4 tin mới nhất)
-organizationId (lầy từ response sau khi đăng nhập thành công)
+top = 4 (Fixed: là lay 4 tin mới nhất)    
+organizationId (là thuộc đơn vị nào, lầy từ response sau khi đăng nhập thành công)
 
 **Note For Response:**
 
