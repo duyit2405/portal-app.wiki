@@ -14,7 +14,7 @@ API lấy danh sách tin tức mới nhất cho loại tin tức Đơn Vị
 **Parameter URL**: N/A 
 
 top = 4 (Fixed: là lay 4 tin mới nhất)    
-organizationId (là thuộc đơn vị nào, lầy từ response sau khi đăng nhập thành công)
+organizationId (là thuộc đơn vị nào, lấy từ response sau khi đăng nhập thành công)
 
 **Note For Response:**
 
