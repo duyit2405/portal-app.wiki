@@ -2,6 +2,7 @@
 
 * **Method**: GET
 * **URL**: /api/UserProfile/GetCurrentUserPermission   
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/UserProfile/GetCurrentUserPermission   
 * **Header:**
 
     Authorization: Bearer {access token}
