@@ -7,4 +7,4 @@ Server: http://vsn.thenhan.com/
 
 **Tin tức**
 
-*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-L%E1%BA%A5y-tin-t%E1%BB%A9c-m%E1%BB%9Bi-nh%E1%BA%A5t-theo-%C4%91%C6%A1n-v%E1%BB%8B/_edit">Lấy tin tức mới nhất theo đơn vị</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-L%E1%BA%A5y-tin-t%E1%BB%A9c-m%E1%BB%9Bi-nh%E1%BA%A5t-theo-%C4%91%C6%A1n-v%E1%BB%8B/_edit">Lấy tin tức mới nhất cho loại tin tức Đơn Vị</a>
