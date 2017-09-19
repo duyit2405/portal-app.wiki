@@ -1,7 +1,8 @@
 **Request**
 
 * **Method**: GET
-* **URL**: /api/News/GetTopNewsByOrganization/{organizationId}?top=4   
+* **URL**: /api/News/GetTopNewsByOrganization/{organizationId}?top=4  
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/News/GetTopNewsByOrganization/{organizationId}?top=4   
 * **Header:**
 
     Authorization: Bearer {access token}
