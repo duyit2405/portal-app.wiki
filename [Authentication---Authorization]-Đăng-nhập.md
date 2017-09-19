@@ -11,15 +11,15 @@
 
 API dùng để access và refresh token    
 
-**Tài khoản có thể tích hợp:**    
+* **Tài khoản có thể tích hợp:**    
 
-Username: nguyenphuc  
-pass:123456   
+    username: nguyenphuc  
+    pass:123456   
 
-username: manager   
-pass: 123456   
+    username: manager   
+    pass: 123456   
 
-**Note For Response:**
+* **Note For Response:**
 
 - avatar: dành cho hình to ngoài cùng của tin tức. Nếu value = "/app/img/default_avatar.jpeg" là dành cho default nếu không có hình. Nếu có hình sẽ có map url rõ ràng.
 
