@@ -10,6 +10,10 @@
 
 API dùng để access và refresh token
 
+**Note For Response:**
+
+- avatar: dành cho hình to ngoài cùng của tin tức. Nếu value = "/app/img/default_avatar.jpeg" là dành cho default nếu không có hình. Nếu có hình sẽ có map url rõ ràng.
+
 **Parameter URL**: N/A 
 
 **Data POST**
