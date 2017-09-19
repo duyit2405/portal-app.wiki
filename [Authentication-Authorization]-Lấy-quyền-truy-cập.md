@@ -7,9 +7,7 @@
 
     Authorization: Bearer {access token}
 
-* **Description**:
-
-API Lấy danh sách quyền truy cập vào các menu của user hiện tại nhằm hiện và ẩn các menu cho thích hợp
+* **Description**: API Lấy danh sách quyền truy cập vào các menu của user hiện tại nhằm hiện và ẩn các menu cho thích hợp
 
 **Parameter URL**: N/A 
 
