@@ -2,7 +2,7 @@
 
 * **Method**: GET
 * **URL**: /api/News/GetNewsTopicsByOrganization/{organizationId}
-* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/News/GetNewsTopicsByOrganization/organizationId
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/News/GetNewsTopicsByOrganization/{organizationId}
 * **Header:**
     Authorization: Bearer {access token}
 
