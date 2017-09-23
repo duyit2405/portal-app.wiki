@@ -6,7 +6,7 @@
 * **Header:**
     Authorization: Bearer {access token}
 
-* **Description**: Lấy danh sách tin mới theo chủ đề
+* **Description**: Lấy danh sách tin mới của tin tức đơn vị  nhóm theo chủ đề
 
 * **Note For Response:**
 
