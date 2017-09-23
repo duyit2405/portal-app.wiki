@@ -1,4 +1,3 @@
-http://onl.thenhan.com/api/News/UnLikeNews/193
 
 **Request**
 
