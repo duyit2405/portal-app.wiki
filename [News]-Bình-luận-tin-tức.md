@@ -10,10 +10,10 @@
 * **DATA:**
 ```json
 {
-    ParentID:  3,
-     Files:  "",
-     Content:  "abc",
-     NewsID:  "193"
+    "ParentID":  3,
+    "Files":  "",
+    "Content":  "abc",
+    "NewsID":  "193"
 }
 
 ```
