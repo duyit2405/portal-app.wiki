@@ -14,3 +14,5 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-L%E1%BA%A5y-danh-s%C3%A1ch-b%C3%ACnh-lu%E1%BA%ADn-trong-tin-t%E1%BB%A9c">Lấy danh sách bình luận trong tin tức</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-L%E1%BA%A5y-danh-s%C3%A1ch-tin-t%E1%BB%A9c-li%C3%AAn-quan-d%E1%BB%B1a-tr%C3%AAn-tags">Lấy danh sách tin tức liên quan</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-B%C3%ACnh-lu%E1%BA%ADn-tin-t%E1%BB%A9c">Bình luận một tin tức</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-Th%C3%ADch-m%E1%BB%99t-tin-t%E1%BB%A9c">Thích một tin tức</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-B%E1%BB%8F-th%C3%ADch-m%E1%BB%99t-tin-t%E1%BB%A9c">Bỏ thích một tin tức</a>
