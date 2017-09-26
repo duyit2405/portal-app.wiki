@@ -9,7 +9,7 @@
 * **Description**: Lấy danh sách tin tức liên quan dựa trên tags
 * **Note For Response:**
 
-**Parameter URL**: N/A 
+**Parameter URL**:   
 
 {NewsId}: của tin tức nào thì lấy theo id của tin tức đó    
 {from}: Vừa vào thì default = 1   
