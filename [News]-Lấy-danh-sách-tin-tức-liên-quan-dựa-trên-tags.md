@@ -11,9 +11,9 @@
 
 **Parameter URL**: N/A 
 
-{NewsId}: của tin tức nào thì lấy theo id của tin tức đó
-{from}: Vừa vào thì default = 1
-{count}: = 10
+{NewsId}: của tin tức nào thì lấy theo id của tin tức đó    
+{from}: Vừa vào thì default = 1   
+{count}: = 10   
 
 * **Response**:
 
