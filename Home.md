@@ -5,7 +5,7 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BAuthentication---Authorization%5D-%C4%90%C4%83ng-nh%E1%BA%ADp">Đăng nhập</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BAuthentication-Authorization%5D-L%E1%BA%A5y-quy%E1%BB%81n-truy-c%E1%BA%ADp">Lấy quyền truy cập</a>
 
-**Tin tức**
+**Tin tức Đơn Vị**
 
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-L%E1%BA%A5y-danh-s%C3%A1ch-ch%E1%BB%A7-%C4%91%E1%BB%81-tin-t%E1%BB%A9c-%C4%91%C6%A1n-v%E1%BB%8B">Lấy danh sách chủ đề tin tức Đơn Vị</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-L%E1%BA%A5y-tin-t%E1%BB%A9c-m%E1%BB%9Bi-nh%E1%BA%A5t-cho-lo%E1%BA%A1i-tin-t%E1%BB%A9c-%C4%90%C6%A1n-V%E1%BB%8B">Lấy tin tức mới nhất cho loại tin tức Đơn Vị</a>
