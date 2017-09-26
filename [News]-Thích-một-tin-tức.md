@@ -7,7 +7,7 @@
 * **Header:**
     Authorization: Bearer {access token}
 
-* **Description**: Lấy danh sách tin mới của tin tức đơn vị  nhóm theo chủ đề
+* **Description**: API thích một tin tức
 
 * **Note For Response:**
 
