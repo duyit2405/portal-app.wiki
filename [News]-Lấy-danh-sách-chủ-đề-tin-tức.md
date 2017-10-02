@@ -2,6 +2,7 @@
 
 * **Method**: GET
 * **URL**: /api/News/GetNewsTopicsByOrganization/{organizationId}
+Nếu là tin tức công ty thì organizationId = 1
 * **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/News/GetNewsTopicsByOrganization/{organizationId}
 * **Header:**
     Authorization: Bearer {access token}
