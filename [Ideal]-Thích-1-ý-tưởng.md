@@ -1,6 +1,6 @@
 **Request**
 
-* **Method**: GET
+* **Method**: POST
 * **URL**: /api/Idea/LikeIdea/{IdealId}
 
 * **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/Idea/LikeIdea/{IdealId}
