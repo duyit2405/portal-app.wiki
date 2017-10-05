@@ -17,3 +17,7 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-B%C3%ACnh-lu%E1%BA%ADn-tin-t%E1%BB%A9c">Bình luận một tin tức</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-Th%C3%ADch-m%E1%BB%99t-tin-t%E1%BB%A9c">Thích một tin tức</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BNews%5D-B%E1%BB%8F-th%C3%ADch-m%E1%BB%99t-tin-t%E1%BB%A9c">Bỏ thích một tin tức</a>
+
+**Ý Tưởng**
+
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-L%E1%BA%A5y-danh-s%C3%A1ch-%C3%BD-t%C6%B0%E1%BB%9Fng">Lấy danh sách ý tưởng</a>
