@@ -21,3 +21,6 @@ Server: http://vsn.thenhan.com/
 **Ý Tưởng**
 
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-L%E1%BA%A5y-danh-s%C3%A1ch-%C3%BD-t%C6%B0%E1%BB%9Fng">Lấy danh sách ý tưởng</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-L%E1%BA%A5y-chi-ti%E1%BA%BFt-%C3%BD-t%C6%B0%E1%BB%9Fng">Lấy chi tiết ý tưởng</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-L%E1%BA%A5y-danh-s%C3%A1ch-b%C3%ACnh-lu%E1%BA%ADn-%C3%BD-t%C6%B0%E1%BB%9Fng">Lấy danh sách bình luận ý tưởng</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-%C4%90%C3%A1nh-gi%C3%A1-m%E1%BB%99t-%C3%BD-t%C6%B0%E1%BB%9Fng">Đánh giá một ý tưởng</a>
