@@ -12,13 +12,6 @@
 **Parameter URL**: N/A 
 
 **Data POST**
-{
-  "ID":"",
-  "Content":"<p>abc</p>",
-  "IdeaID":"2",
-  "ParentID":5,
-  "Level":2
-}
 
 ```json
 {  
@@ -28,7 +21,6 @@
    ParentID: 5, 
    Level: 2
 }
-
 ```
 
 * **Response**:
