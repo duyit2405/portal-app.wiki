@@ -6,7 +6,7 @@
 * **Header:**
 
     Authorization: Bearer {access token}
-* **Description**: Bình luận ý tưởng
+* **Description**: save hình ảnh đã upload thành avatar
 * **Note For Response:**
 
 **Parameter URL**:
