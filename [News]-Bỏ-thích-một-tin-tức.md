@@ -3,7 +3,7 @@
 
 * **Method**: POST
 * **URL**: /api/News/UnLikeNews/{newsId}
-* **FULL URL WITH SERVER**: http://onl.thenhan.com/api/News/UnLikeNews/{newsId}
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/News/UnLikeNews/{newsId}
 * **Header:**
     Authorization: Bearer {access token}
 
