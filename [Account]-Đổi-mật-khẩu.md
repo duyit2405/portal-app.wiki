@@ -2,7 +2,7 @@
 
 * **Method**: POST
 * **URL**: /api/Account/ChangePassword
-* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/IdeaComment/CommentOnIdea
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/Account/ChangePassword
 * **Header:**
 
     Authorization: Bearer {access token}
