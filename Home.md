@@ -31,3 +31,8 @@ Server: http://vsn.thenhan.com/
 **Thông tin tài khoản**
 
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BAccount%5D--L%E1%BA%A5y-th%C3%B4ng-tin-profile">Lấy thông tin profile</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BAccount%5D-C%E1%BA%ADp-nh%E1%BA%ADt-profile">Cập nhật profile</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BAccount%5D-Reset-m%E1%BA%ADt-kh%E1%BA%A9u">Reset mật khẩu</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BAccount%5D-%C4%90%E1%BB%95i-m%E1%BA%ADt-kh%E1%BA%A9u">Đổi mật khẩu</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BUpload%5D-Upload-h%C3%ACnh-%E1%BA%A3nh-file">Upload hình ảnh file</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/Save-file-%C4%91%C3%A3-upload-th%C3%A0nh-avatar">Save file đã upload thành avatar</a>
