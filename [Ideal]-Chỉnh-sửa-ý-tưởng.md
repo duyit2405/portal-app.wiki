@@ -21,34 +21,12 @@
 
 ```json
 {
-"ContentHtml":"Mô tả chi tiết",
-"ContentText":"Mô tả chi tiết",
-"Description":"Nội dung tóm tắt",
-"Title":"Tiêu đè Ý tưởng"
+    "ID": 3,
+    "ContentHtml":"Mô tả chi tiết 11",
+    "ContentText":"Mô tả chi tiết 11",
+    "Description":"Nội dung tóm tắt 11",
+    "Title":"Tiêu đè Ý tưởng 111"
 }
 ```
 
-* **Response**:
-
-```json
-{
-  "ID": 3,
-  "Title": "Tiêu đè Ý tưởng",
-  "Description": "Nội dung tóm tắt",
-  "ContentText": "Mô tả chi tiết",
-  "ContentHtml": "Mô tả chi tiết",
-  "CreatedTime": "2017-10-25T08:54:38.1996531+07:00",
-  "LastModified": "2017-10-25T08:54:38.1996531+07:00",
-  "Status": 0,
-  "AuthorDetail": {
-    "BusinessEntityID": 583,
-    "DisplayName": "Phúc Nguyễn",
-    "Avatar": "/Download/avatar/1037/2116/583.gif?1508656682851"
-  },
-  "Liked": false,
-  "TotalLike": 0,
-  "TotalComment": 0,
-  "Rating": 0,
-  "NumberOfRating": 0
-}
-```
+* **Response**: N/A
