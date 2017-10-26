@@ -27,6 +27,9 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-Th%C3%ADch-1-%C3%BD-t%C6%B0%E1%BB%9Fng">Thích 1 ý tưởng</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-B%E1%BB%8F-th%C3%ADch-1-%C3%BD-t%C6%B0%E1%BB%9Fng">Bỏ thích 1 ý tưởng</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-B%C3%ACnh-lu%E1%BA%ADn-%C3%BD-t%C6%B0%E1%BB%9Fng">Bình luận ý tưởng</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-T%E1%BA%A1o-%C3%9D-t%C6%B0%E1%BB%9Fng">Tạo ý tưởng</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-Ch%E1%BB%89nh-s%E1%BB%ADa-%C3%BD-t%C6%B0%E1%BB%9Fng">Chỉnh sữa ý tưởng</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BIdeal%5D-X%C3%B3a-m%E1%BB%99t-%C3%BD-t%C6%B0%E1%BB%9Fng">Xóa một ý tưởng</a>
 
 **Thông tin tài khoản**
 
@@ -36,3 +39,9 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BAccount%5D-%C4%90%E1%BB%95i-m%E1%BA%ADt-kh%E1%BA%A9u">Đổi mật khẩu</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BUpload%5D-Upload-h%C3%ACnh-%E1%BA%A3nh-file">Upload hình ảnh file</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/Save-file-%C4%91%C3%A3-upload-th%C3%A0nh-avatar">Save file đã upload thành avatar</a>
+
+**Lịch**
+
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BUsers%5D-L%E1%BA%A5y-danh-s%C3%A1ch-nh%C3%A2n-vi%C3%AAn-theo-ph%C3%B2ng-ban">Lấy danh sách nhân viên theo phòng ban</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BCalendar%5D-L%E1%BA%A5y-danh-s%C3%A1ch-ph%C3%B2ng-h%E1%BB%8Dp">Lấy danh sách phòng họp</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BCalendar%5D-L%E1%BA%A5y-danh-s%C3%A1ch-l%E1%BB%8Bch-c%C3%B4ng-ty">Lấy danh sách lịch công ty</a>
