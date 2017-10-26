@@ -9,6 +9,8 @@
 
 * **Description**: Lấy danh sách nhân viên theo phòng ban
 
+Dành cho 4 đối tượng: Chủ trì, chuận bị, khách mời, người tham gia
+
 * **Note For Response:**
 
 **Parameter URL**: N/A 
