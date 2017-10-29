@@ -46,7 +46,7 @@
   "externalParticipants": "Người khác",
   "externalPreparators": "Người ngoài"
 }
-```json
+```
 
 * **Response**:
 
