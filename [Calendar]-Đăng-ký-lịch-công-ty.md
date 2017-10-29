@@ -18,6 +18,7 @@
 
 **Parameter URL**: N/A 
 * **Post Data**:
+```json
 {
   "Title": "Cuộc họp CN",
   "Type": "success",
@@ -45,7 +46,7 @@
   "externalParticipants": "Người khác",
   "externalPreparators": "Người ngoài"
 }
-
+```json
 
 * **Response**:
 
