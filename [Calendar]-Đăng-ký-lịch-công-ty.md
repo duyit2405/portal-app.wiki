@@ -20,31 +20,26 @@
 * **Post Data**:
 ```json
 {
-  "Title": "Cuộc họp CN",
-  "Type": "success",
-  "MeetingRoomID": 6,
-  "ExternalMeetingRoom": "",
-  "NoticeAt": "2017-10-29T07:00:00+07:00",
-  "Description": null,
-  "Content": null,
-  "StartAt": "2017-10-29T08:00:00+07:00",
-  "EndAt": "2017-10-29T17:00:00+07:00",
-  "ChairmanID": null,
-  "ExternalChairman": "Người khác",
-  "PreparatorIDs": [ 21 ],
-  "ExternalPreparators": "",
-  "ParticipantIDs": [ 21 ],
-  "ExternalParticipants": "",
-  "GuestIDs": [ 21 ],
-  "ExternalGuests": "",
-  "Status": "1",
-  "draggable": false,
-  "resizable": false,
-  "CalendarType": 0,
-  "isAdding": true,
-  "externalGuests": "Người ngoài",
-  "externalParticipants": "Người khác",
-  "externalPreparators": "Người ngoài"
+    
+"chairmanID": null,
+"externalChairman":"Người ngoài",
+"preparatorIDs": null,
+"externalPreparators":"người 1, người 2",
+"participantIDs": null,
+"externalParticipants":"người 1, người 2",
+"guestIDs": [],
+"externalGuests":"người 1, người 2",
+"status": 1,
+"calendarType":1,
+"title":"Cuộc hop",
+"meetingRoomID":null,
+"externalMeetingRoom": "Phòng họp ngoài",
+"type": "success",
+"noticeAt":"2017-11-01T08:00:00+07:00",
+"description": "Mô tả cuộc họp",
+"content": "Nội dung họp",
+"startAt":"2017-11-01T08:00:00+07:00",
+"endAt": "2017-11-01T12:00:00+07:00"
 }
 ```
 
@@ -52,35 +47,25 @@
 
 ```json
 {
-  "ID": 2124,
-  "Title": "Cuộc họp CN",
+  "ID": 2134,
+  "Title": "Cuộc hop",
   "Type": "success",
-  "ExternalMeetingRoom": "",
-  "NoticeAt": "2017-10-29T07:00:00+07:00",
-  "StartAt": "2017-10-29T08:00:00+07:00",
-  "EndAt": "2017-10-29T17:00:00+07:00",
-  "LastModified": "2017-10-29T09:45:25.5223612+07:00",
+  "ExternalMeetingRoom": "Phòng họp ngoài",
+  "NoticeAt": "2017-11-01T08:00:00+07:00",
+  "StartAt": "2017-11-01T08:00:00+07:00",
+  "EndAt": "2017-11-01T12:00:00+07:00",
+  "LastModified": "2017-10-31T22:51:32.9363182+07:00",
   "CreateTime": "0001-01-01T00:00:00+07:00",
-  "PreparatorDetails": [
-    {
-      "BusinessEntityID": 0
-    }
-  ],
-  "ParticipantDetails": [
-    {
-      "BusinessEntityID": 0
-    }
-  ],
-  "GuestDetails": [
-    {
-      "BusinessEntityID": 0
-    }
-  ],
+  "PreparatorDetails": [],
+  "ParticipantDetails": [],
+  "GuestDetails": [],
   "ViewerDetails": [],
-  "ExternalChairman": "Người khác",
-  "ExternalPreparators": "Người ngoài",
-  "ExternalParticipants": "Người khác",
-  "ExternalGuests": "Người ngoài",
-  "CalendarType": 0
+  "ExternalChairman": "Người ngoài",
+  "ExternalPreparators": "người 1, người 2",
+  "ExternalParticipants": "người 1, người 2",
+  "Description": "Mô tả cuộc họp",
+  "ExternalGuests": "người 1, người 2",
+  "Content": "Nội dung họp",
+  "CalendarType": 1
 }
 ```
