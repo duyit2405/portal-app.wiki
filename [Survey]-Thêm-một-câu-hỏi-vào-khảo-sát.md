@@ -18,8 +18,9 @@
 * **Post Data**: N/A
 ```json
 {
+"ID": 6,
   "index": 2,
-  "Content": "<p>Nội dung câu hỏi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
+  "Content": "<p>Nội dung câu hỏi</p>",
   "Options": [
     {
       "Content": "Option 1"
