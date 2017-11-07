@@ -17,11 +17,12 @@
 
 **Parameter URL**: N/A 
 * **Post Data**: N/A
+```json
 {
   "ID": 8,
   "Content": "Tùy chọn được thêm"
 }
-
+```
 * **Response**: Respone trả về Id của option
 
 ```json
