@@ -15,12 +15,10 @@ from to có dạng: YYYY/MM/DD hoặc YYYY-MM-DD
 
 * **Note For Response:**
 
-- ContentHTML  = ContentText
-
 **Parameter URL**: N/A 
 
 **GET**
-http://vsn.thenhan.com/api/Calendar/GetCalendarByOrganization?fromDate=2017-10-23&toDate=2017-10-29
+http://vsn.thenhan.com/api/Calendar/GetCalendarByOrganization?fromDate=2017-11-06&toDate=2017-11-12
 
 * **Response**:
 
