@@ -9,7 +9,7 @@ Id là id của option được vote
 
   Authorization:Bearer {access_token}
 
-* **Description**: Vote một option
+* **Description**: Undo Vote một option
 
 
 * **Note For Response:**
