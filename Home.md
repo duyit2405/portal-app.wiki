@@ -54,3 +54,6 @@ Server: http://vsn.thenhan.com/
 **Khảo sát**  
 
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-L%E1%BA%A5y-danh-s%C3%A1ch-kh%E1%BA%A3o-s%C3%A1t">Lấy danh sách khảo sát</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-L%E1%BA%A5y-chi-ti%E1%BA%BFt-kh%E1%BA%A3o-s%C3%A1t">Lấy chi tiết khảo sát</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-T%E1%BA%A1o-kh%E1%BA%A3o-s%C3%A1t">Tạo một khảo sát</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-Th%C3%AAm-m%E1%BB%99t-c%C3%A2u-h%E1%BB%8Fi-v%C3%A0o-kh%E1%BA%A3o-s%C3%A1t">Thêm một câu hỏi vào khảo sát</a>
