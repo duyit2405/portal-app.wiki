@@ -57,3 +57,8 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-L%E1%BA%A5y-chi-ti%E1%BA%BFt-kh%E1%BA%A3o-s%C3%A1t">Lấy chi tiết khảo sát</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-T%E1%BA%A1o-kh%E1%BA%A3o-s%C3%A1t">Tạo một khảo sát</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-Th%C3%AAm-m%E1%BB%99t-c%C3%A2u-h%E1%BB%8Fi-v%C3%A0o-kh%E1%BA%A3o-s%C3%A1t">Thêm một câu hỏi vào khảo sát</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-X%C3%B3a-c%C3%A2u-h%E1%BB%8Fi-trong-kh%E1%BA%A3o-s%C3%A1t">Xóa một câu hỏi vào khảo sát</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-Th%C3%AAm-m%E1%BB%99t-option-v%C3%A0o-c%C3%A2u-h%E1%BB%8Fi">Thêm một option vào câu hỏi</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-Vote-m%E1%BB%99t-option">Vote một option</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-Undo-Vote-m%E1%BB%99t-option">Undo Vote một option</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-X%C3%B3a-kh%E1%BA%A3o-s%C3%A1t">Xóa khảo sát</a>
