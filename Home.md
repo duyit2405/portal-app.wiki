@@ -50,3 +50,7 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BCalendar%5D-Ch%E1%BB%89nh-s%E1%BB%ADa-l%E1%BB%8Bch-%C4%91%C6%A1n-v%E1%BB%8B">Chỉnh sửa lịch đơn vị</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BCalendar%5D-Ch%E1%BB%89nh-s%E1%BB%ADa-l%E1%BB%8Bch-tu%E1%BA%A7n">Chỉnh sửa lịch tuần</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BCalendar%5D-L%E1%BA%A5y-l%E1%BB%8Bch-s%E1%BB%AD-ch%E1%BB%89nh-s%E1%BB%ADa-l%E1%BB%8Bch">Lấy lịch sử chỉnh sửa lịch</a>
+
+**Khảo sát**  
+
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-L%E1%BA%A5y-danh-s%C3%A1ch-kh%E1%BA%A3o-s%C3%A1t">Lấy danh sách khảo sát</a>
