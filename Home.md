@@ -62,3 +62,12 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-Vote-m%E1%BB%99t-option">Vote một option</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-Undo-Vote-m%E1%BB%99t-option">Undo Vote một option</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BSurvey%5D-X%C3%B3a-kh%E1%BA%A3o-s%C3%A1t">Xóa khảo sát</a>
+
+**Công việc**   
+
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-L%E1%BA%A5y-danh-s%C3%A1ch-c%C3%B4ng-vi%E1%BB%87c-%C4%91%C6%B0%E1%BB%A3c-xem">Lấy danh sách công việc được xem</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-L%E1%BA%A5y-danh-s%C3%A1ch-c%C3%B4ng-vi%E1%BB%87c-%C4%91%C6%B0%E1%BB%A3c-giao">Lấy danh sách công việc được giao</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-L%E1%BA%A5y-danh-s%C3%A1ch-c%C3%B4ng-vi%E1%BB%87c-%C4%91%C3%A3-giao">Lấy danh sách công việc đã giao</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-Giao-c%C3%B4ng-vi%E1%BB%87c">Giao công việc</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-K%E1%BA%BFt-th%C3%BAc-m%E1%BB%99t-c%C3%B4ng-vi%E1%BB%87c">Kết thúc một công việc</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-X%C3%B3a-m%E1%BB%99t-c%C3%B4ng-vi%E1%BB%87c">Xóa một công việc</a>
