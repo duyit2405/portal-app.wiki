@@ -1,8 +1,8 @@
 **Request**
 
 * **Method**: GET
-* **URL**: /api/Task/GetAssignedTasks/
-* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/Task/GetAssignedTasks/
+* **URL**: /api/Task/GetViewOnlyTasks/
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/Task/GetViewOnlyTasks/
 * **Header:**
 
      Authorization:Bearer {access_token}
