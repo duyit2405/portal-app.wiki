@@ -1,8 +1,8 @@
 **Request**
 
 * **Method**: GET
-* **URL**: /GetTransferRequestsByReceiver/
-* **FULL URL WITH SERVER**: http://vsn.thenhan.com/GetTransferRequestsByReceiver/
+* **URL**: /api/Task/GetTransferRequestsByReceiver/
+* **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/Task/GetTransferRequestsByReceiver/
 * **Header:**
 
      Authorization:Bearer {access_token}
