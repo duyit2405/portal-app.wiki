@@ -73,3 +73,13 @@ Server: http://vsn.thenhan.com/
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-X%C3%B3a-m%E1%BB%99t-c%C3%B4ng-vi%E1%BB%87c">Xóa một công việc</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-Ki%E1%BB%83m-tra-c%C3%B3-y%C3%AAu-c%E1%BA%A7u-chuy%E1%BB%83n-giao-c%C3%B4ng-vi%E1%BB%87c">Kiểm tra có yêu cầu chuyển giao công việc</a>
 *  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-Ki%E1%BB%83m-tra-c%C3%B3-y%C3%AAu-c%E1%BA%A7u-k%E1%BA%BFt-th%C3%BAc-c%C3%B4ng-vi%E1%BB%87c">Kiểm tra có yêu cầu kết thúc công việc</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-T%E1%BA%A1o-b%C3%A1o-c%C3%A1o-cho-c%C3%B4ng-vi%E1%BB%87c">Tạo báo cáo cho công việc</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-L%E1%BA%A5y-danh-s%C3%A1ch-b%C3%A1o-c%C3%A1o">Lấy danh sách báo cáo</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-Ch%E1%BB%89nh-s%E1%BB%ADa-c%C3%B4ng-vi%E1%BB%87c">Chỉnh sửa công việc</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-Y%C3%AAu-c%E1%BA%A7u-chuy%E1%BB%83n-giao-c%C3%B4ng-vi%E1%BB%87c">Yêu cầu chuyển giao công việc</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-L%E1%BA%A5y-c%C3%A1c-y%C3%AAu-c%E1%BA%A7u-chuy%E1%BB%83n-giao-c%C3%B4ng-vi%E1%BB%87c-c%E1%BB%A7a-m%C3%ACnh-cho-ng%C6%B0%E1%BB%9Di-kh%C3%A1c">Lấy các yêu cầu chuyển giao công việc của mình cho người khác</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/L%E1%BA%A5y-c%C3%A1c-y%C3%AAu-c%E1%BA%A7u-chuy%E1%BB%83n-giao-c%C3%B4ng-vi%E1%BB%87c-cho-m%C3%ACnh">Lấy các yêu cầu chuyển giao công việc cho mình</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/L%E1%BA%A5y-c%C3%A1c-y%C3%AAu-c%E1%BA%A7u-chuy%E1%BB%83n-giao-c%C3%B4ng-vi%E1%BB%87c-do-m%C3%ACnh-giao">Lấy các yêu cầu chuyển giao công việc do mình giao</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-X%C3%A1c-nh%E1%BA%ADn-chuy%E1%BB%83n-giao">Xác nhận chuyển giao</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-L%E1%BA%A5y-danh-s%C3%A1ch-c%C3%B4ng-vi%E1%BB%87c-c%E1%BB%A7a-c%C3%B4ng-ty">Lấy danh sách công việc của công ty</a>
+*  <a href="https://github.com/duyit2405/portal-app/wiki/%5BTask%5D-L%E1%BA%A5y-danh-s%C3%A1ch-c%C3%B4ng-vi%E1%BB%87c-c%E1%BB%A7a-%C4%91%C6%A1n-v%E1%BB%8B">Lấy danh sách công việc của đơn vị</a>
