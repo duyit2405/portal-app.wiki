@@ -8,6 +8,11 @@
     Authorization: Bearer {access token}
 
 * **Description**: API Lấy danh sách quyền truy cập vào các menu của user hiện tại nhằm hiện và ẩn các menu cho thích hợp
+* Ý nghĩa:
+- NewsPermissions: 0: doc tin đơn vị, 1: tạo tin, 2: chỉnh sửa tin, 3: xóa tin, 4: duyệt tin, tin công ty luôn được đọc
+- TaskAction: 4: thay đổi owner lúc tạo (quan trọng), 5: xem báo cáo tổng hợp của toàn bộ cty, 6: xem báo cáo tổng hợp của đơn vị trong mục công ty, 7: xem báo cáo trong đơn vị
+- CalendarAction: 0: đăng ký lịch đơn vị, 3: đăng ký lịch công ty
+
 
 **Parameter URL**: N/A 
 
