@@ -25,64 +25,35 @@
 {
   "EventCalendars": [
     {
-      "ID": 2207,
-      "Title": "sss",
-      "Type": "info",
-      "ExternalMeetingRoom": "ĐK Lịch",
-      "NoticeAt": "2018-01-23T07:00:00+07:00",
-      "StartAt": "2018-01-23T08:00:00+07:00",
-      "EndAt": "2018-01-23T17:00:00+07:00",
-      "LastModified": "2018-01-23T22:31:25.597+07:00",
+      "ID": 2213,
+      "Title": "Cuộc hop",
+      "Type": "success",
+      "ExternalMeetingRoom": "Phòng họp ngoài",
+      "NoticeAt": "2018-11-05T08:00:00+07:00",
+      "StartAt": "2018-01-25T08:00:00+07:00",
+      "EndAt": "2018-01-25T12:00:00+07:00",
+      "LastModified": "2018-01-26T23:18:13.347+07:00",
       "LastEditorDetail": {
         "BusinessEntityID": 583,
         "DisplayName": "Phúc Nguyễn",
         "Avatar": "avatar/1037/2116/P_20171224_215809_vHDR_Auto.jpg"
       },
       "CreateTime": "0001-01-01T00:00:00+07:00",
-      "ChairmanDetail": {
-        "BusinessEntityID": 584,
-        "DisplayName": "TEST",
-        "Avatar": "/app/img/default_department_avatar.png",
-        "Acronym": "TEST"
-      },
-      "PreparatorDetails": [
+      "PreparatorDetails": [],
+      "ParticipantDetails": [],
+      "GuestDetails": [],
+      "ViewerDetails": [
         {
-          "BusinessEntityID": 584,
-          "DisplayName": "TEST",
-          "Avatar": "/app/img/default_department_avatar.png",
-          "Acronym": "TEST"
+          "BusinessEntityID": 585,
+          "DisplayName": "Manager",
+          "Avatar": "/Download/avatar/2420/1618/585.jpg?1514128068804"
         }
       ],
-      "ParticipantDetails": [
-        {
-          "BusinessEntityID": 584,
-          "DisplayName": "TEST",
-          "Avatar": "/app/img/default_department_avatar.png",
-          "Acronym": "TEST"
-        }
-      ],
-      "GuestDetails": [
-        {
-          "BusinessEntityID": 584,
-          "DisplayName": "TEST",
-          "Avatar": "/app/img/default_department_avatar.png",
-          "Acronym": "TEST"
-        }
-      ],
-      "ViewerDetails": [],
-      "ExternalChairman": "",
-      "ExternalPreparators": "",
-      "ExternalParticipants": "",
-      "ExternalGuests": "",
+      "Content": "Nội dung họp",
       "OwnerDetail": {
         "BusinessEntityID": 583,
         "DisplayName": "Phúc Nguyễn",
         "Avatar": "avatar/1037/2116/P_20171224_215809_vHDR_Auto.jpg"
-      },
-      "OrganizationDetail": {
-        "BusinessEntityID": 1,
-        "DisplayName": "MobiFone8",
-        "Avatar": "/app/img/default_department_avatar.png"
       },
       "CalendarType": 0
     }
