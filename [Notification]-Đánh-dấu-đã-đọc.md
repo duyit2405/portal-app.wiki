@@ -1,7 +1,7 @@
 **Request**
 
 * **Method**: POST
-* **URL**: /api/UserProfile/SetAsRead?objectID={}&type={}
+* **URL**: /api/UserProfile/SetAsRead?objectID={objectID}&type={type}
 
 * **FULL URL WITH SERVER**: http://vsn.thenhan.com/api/UserProfile/SetAsRead?objectID={}&type={}
 * **Note For URL:**
@@ -17,7 +17,7 @@
 
 
 **Parameter URL**: N/A 
-
+* **POST**:  /api/UserProfile/SetAsRead?objectID=49&Type=16
 
 * **Response**:
 
